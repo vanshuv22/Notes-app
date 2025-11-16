@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Daily Task",
+    "description": "Task to complete today including coding practice,assignment submission.",
+    "category": "Work",
+    "createdAt": "2025-01-12T09:00:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Personal Care Items",
+    "description": "Moisturizer,Sunscreen,Hair oil,Facewash",
+    "category": "Personal",
+    "createdAt": "2025-02-10T14:30:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Daily Life Ideas",
+    "description": "Things I want to try to improve my routine and habits.",
+    "category": "Ideas",
+    "createdAt": "2025-03-05T20:00:00Z"
+  }
+]
